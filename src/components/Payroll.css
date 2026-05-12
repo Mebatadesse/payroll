@@ -1,0 +1,244 @@
+/* Payroll.css - Professional & Responsive Styles */
+
+/* Header section */
+.payroll-header {
+  margin-bottom: 1.5rem;
+}
+.payroll-header h4 {
+  font-weight: 700;
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+.payroll-subtitle {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* Two-column layout */
+.payroll-two-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.payroll-column {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Cards (Paper in MUI) */
+.payroll-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  height: 100%;
+}
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1976d2;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid #1976d2;
+  padding-left: 0.75rem;
+}
+
+/* Form group spacing */
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #495057;
+}
+
+/* ALL INPUTS HAVE WHITE BACKGROUND */
+.form-control {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  transition: 0.2s;
+  background-color: #ffffff;  /* WHITE BACKGROUND */
+}
+.form-control:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.2);
+  background-color: #ffffff;  /* keep white on focus */
+}
+
+/* Employee ID input – ensure white (reinforced) */
+.employee-id-input {
+  background-color: #ffffff !important;
+}
+
+/* Row with fetch button */
+.fetch-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.fetch-row .form-control {
+  flex: 3;
+}
+.fetch-btn {
+  flex: 1;
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 42px;
+}
+.fetch-btn:hover {
+  background: #115293;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1rem 0 0.5rem;
+  color: #343a40;
+}
+
+/* Total deductions box */
+.total-deductions {
+  background: #f8f9fa;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+/* Button row */
+.button-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.btn-primary, .btn-secondary {
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+  font-size: 0.9rem;
+}
+.btn-primary {
+  background: #1976d2;
+  color: white;
+}
+.btn-primary:hover {
+  background: #115293;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #6c757d;
+  color: #495057;
+}
+.btn-secondary:hover {
+  background: #f1f3f5;
+}
+
+/* Payslip preview cards */
+.payslip-details-card, .payslip-earnings-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.payslip-details-card h6, .payslip-earnings-card h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+.details-grid {
+  display: grid;
+  gap: 0.5rem;
+}
+.details-grid p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.earnings-row, .deductions-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+.total-earnings, .total-deductions {
+  font-weight: 700;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #dee2e6;
+}
+.net-salary-box {
+  background: #e8f0fe;
+  padding: 0.75rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+/* Recent payroll table wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+.payroll-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.payroll-table th, .payroll-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+}
+.payroll-table th {
+  background: #f0f7ff;
+  font-weight: 600;
+}
+.action-icon {
+  color: #1976d2;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .payroll-two-columns {
+    flex-direction: column;
+  }
+  .fetch-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .fetch-btn {
+    width: 100%;
+  }
+  .button-row {
+    flex-direction: column;
+  }
+  .payroll-table th, .payroll-table td {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+  }
+}

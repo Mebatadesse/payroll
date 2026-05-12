@@ -1,0 +1,89 @@
+/* Reports.css */
+.reports-container {
+  padding: 1.5rem 0;
+}
+
+.page-title {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.header-divider {
+  margin-bottom: 1.5rem;
+}
+
+/* Summary Cards */
+.summary-cards {
+  margin-bottom: 2rem;
+}
+
+.summary-card {
+  height: 100%;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.summary-card h4 {
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.card-blue {
+  border-left: 4px solid #1976d2;
+}
+.card-red {
+  border-left: 4px solid #dc3545;
+}
+.card-green {
+  border-left: 4px solid #28a745;
+}
+.card-purple {
+  border-left: 4px solid #6f42c1;
+}
+
+/* Department Table */
+.department-paper, .transactions-paper {
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.table-header {
+  background-color: #f0f7ff;
+}
+.table-header th {
+  font-weight: 600;
+}
+
+.department-table th,
+.department-table td,
+.transactions-table th,
+.transactions-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .summary-card h4 {
+    font-size: 1.5rem;
+  }
+  .department-paper, .transactions-paper {
+    padding: 1rem;
+  }
+  .department-table th,
+  .department-table td,
+  .transactions-table th,
+  .transactions-table td {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}
